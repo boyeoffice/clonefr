@@ -5,8 +5,8 @@
   "author": "Olakunle Boye",
   "private": true,
   "scripts": {
-    "dev": "cross-env NODE_ENV=development webpack-dev-server --open --hot",
-    "build": "cross-env NODE_ENV=production webpack --progress --hide-modules"
+    "dev": "node init && cross-env NODE_ENV=development webpack-dev-server --open --hot",
+    "build": "node init && cross-env NODE_ENV=production webpack --progress --hide-modules"
   },
   "dependencies": {
     "axios": "^0.16.2",
